@@ -1,0 +1,83 @@
+/* ─── Telemetry Bar Styles ───────────────────────────────────────────────── */
+
+.telemetry-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 20px;
+  background: var(--surface-secondary);
+  border-bottom: 1px solid var(--border-subtle);
+  flex-shrink: 0;
+  gap: 10px;
+  min-height: 28px;
+}
+
+.telemetry-bar--empty {
+  justify-content: center;
+  gap: 6px;
+  font-size: 10px;
+  color: var(--text-muted);
+  opacity: 0.5;
+}
+
+/* ── Metrics Row ─────────────────────────────────────────────────────────── */
+
+.telemetry-bar__metrics {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.telemetry-bar__metric {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 10px;
+  font-family: var(--font-mono);
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.telemetry-bar__metric svg {
+  color: var(--accent-primary);
+  flex-shrink: 0;
+}
+
+.telemetry-bar__metric--muted {
+  opacity: 0.5;
+}
+
+.telemetry-bar__divider {
+  width: 1px;
+  height: 12px;
+  background: var(--border-subtle);
+  flex-shrink: 0;
+}
+
+/* ── Anomaly Flags ───────────────────────────────────────────────────────── */
+
+.telemetry-bar__flags {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.telemetry-bar__flag {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 9px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 2px 6px;
+  border-radius: 3px;
+  border: 1px solid;
+  background: rgba(0, 0, 0, 0.2);
+  animation: flag-pulse 2s ease-in-out infinite;
+}
+
+@keyframes flag-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
